@@ -212,7 +212,7 @@ export default function App() {
 
   const filteredOpts = (state?.latestOptimizations ?? []).filter((a) => {
     if (optMode === 'safe') return a.mode === 'safe';
-    if (optMode === 'gaming') return a.mode === 'game' || a.mode === 'safe';
+    if (optMode === 'gaming') return a.mode === 'gaming' || a.mode === 'safe';
     return true;
   });
 
@@ -484,7 +484,7 @@ export default function App() {
             <div className="tabs">
               <button className={`tab-btn ${optMode === 'safe' ? 'active' : ''}`} onClick={() => setOptMode('safe')}>Modo Seguro</button>
               <button className={`tab-btn ${optMode === 'advanced' ? 'active' : ''}`} onClick={() => setOptMode('advanced')}>Modo Avanzado</button>
-              <button className={`tab-btn ${optMode === 'game' ? 'active' : ''}`} onClick={() => setOptMode('game')}>Modo Gaming</button>
+              <button className={`tab-btn ${optMode === 'gaming' ? 'active' : ''}`} onClick={() => setOptMode('gaming')}>Modo Gaming</button>
             </div>
 
             <div className="grid-2">
@@ -541,7 +541,7 @@ export default function App() {
           </>
         )}
 
-        {view === 'game' && (
+        {view === 'gaming' && (
           <>
             <div className="page-header">
               <div>
