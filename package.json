@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "description": "Multiplatform network diagnostics, latency analysis, and reversible optimization suite for Android and Windows 10/11.",
-  "packageManager": "pnpm@12.22.0",
+  "packageManager": "pnpm@10.15.0",
   "scripts": {
     "build:core": "pnpm --filter @netoptimizer/core build",
     "build:server": "pnpm --filter @netoptimizer/server build",
